@@ -1,0 +1,1 @@
+throw "input is void"
